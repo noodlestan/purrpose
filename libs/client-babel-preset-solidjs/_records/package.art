@@ -2,7 +2,7 @@
 
 ## Package: Client Babel Preset Solid JS
 
-**Purpose:** SolidJS JSX transform preset for `@purrpose/client-babel`.
+**Purpose:** Enable `@purrpose/client-babel` to compile SolidJS TSX/JSX components in the browser.
 
 **Description:** SolidJS JSX transform preset for `@purrpose/client-babel`.
 

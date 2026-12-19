@@ -2,7 +2,7 @@
 
 ## Package: Solid Shiki Service
 
-**Purpose:** Shiki syntax highlighting service for SolidJS.
+**Purpose:** Provide reactive, Prettier-formatted Shiki-highlighted HTML resources for SolidJS components.
 
 **Description:** Shiki syntax highlighting service for SolidJS.
 
