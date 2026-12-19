@@ -1,0 +1,28 @@
+# Module
+
+## Package: Client Babel Preset Solid JS
+
+**Purpose:** SolidJS JSX transform preset for `@purrpose/client-babel`.
+
+**Description:** SolidJS JSX transform preset for `@purrpose/client-babel`.
+
+**Owner:** Project: Purrpose
+
+**Namespace:** Namespace: Purrpose
+
+**Author:** Noodlestan Collective
+
+**Path:** `libs/client-babel-preset-solidjs/`
+
+**Canonical Name:** `@purrpose/client-babel-preset-solidjs`
+
+**Private:** `false`
+
+**Keywords:**
+
+- library
+- jsx
+- babel
+- solidjs
+
+**License:** License: Noodlestan 2026 MIT

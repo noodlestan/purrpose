@@ -1,0 +1,29 @@
+# Module
+
+## Package: Client Babel
+
+**Purpose:** In-browser JSX/TSX compiler for playgrounds and documentation tools.
+
+**Description:** In-browser JSX/TSX compiler for playgrounds and documentation tools.
+
+**Owner:** Project: Purrpose
+
+**Namespace:** Namespace: Purrpose
+
+**Author:** Noodlestan Collective
+
+**Path:** `libs/client-babel/`
+
+**Canonical Name:** `@purrpose/client-babel`
+
+**Private:** `false`
+
+**Keywords:**
+
+- library
+- jsx
+- tsx
+- babel
+- solidjs
+
+**License:** License: Noodlestan 2026 MIT

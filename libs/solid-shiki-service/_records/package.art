@@ -1,0 +1,28 @@
+# Module
+
+## Package: Solid Shiki Service
+
+**Purpose:** Shiki syntax highlighting service for SolidJS.
+
+**Description:** Shiki syntax highlighting service for SolidJS.
+
+**Owner:** Project: Purrpose
+
+**Namespace:** Namespace: Purrpose
+
+**Author:** Noodlestan Collective
+
+**Path:** `libs/solid-shiki-service/`
+
+**Canonical Name:** `@purrpose/solid-shiki-service`
+
+**Private:** `false`
+
+**Keywords:**
+
+- library
+- shiki
+- syntax-highlighting
+- solidjs
+
+**License:** License: Noodlestan 2026 MIT
