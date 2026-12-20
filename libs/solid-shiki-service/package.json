@@ -1,7 +1,7 @@
 {
   "name": "@purrpose/solid-shiki-service",
   "version": "0.0.13",
-  "description": "Shiki syntax highlighting service for SolidJS.",
+  "description": "Reactive, Prettier-formatted Shiki-highlighted HTML resources for SolidJS components.",
   "keywords": [
     "library",
     "shiki",

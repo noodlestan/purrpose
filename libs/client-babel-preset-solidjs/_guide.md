@@ -1,6 +1,6 @@
 # Client Babel Preset Solidjs
 
-The `@purrpose/client-babel-preset-solidjs` package provides a SolidJS JSX transform preset for `@purrpose/client-babel`.
+The `@purrpose/client-babel-preset-solidjs` package provides SolidJS JSX transform preset for `@purrpose/client-babel`, providing the `solidPreset` Babel preset for `babel-plugin-jsx-dom-expressions` configured with `moduleName` `solid-js/web`, SolidJS built-ins, `contextToCustomElements`, `wrapConditionals`, `generate: 'dom'`, and a `solid-js/web` scope `require`.
 
 ## Recommended Reading
 

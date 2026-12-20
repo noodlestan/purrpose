@@ -1,6 +1,6 @@
 # Client Babel
 
-The `@purrpose/client-babel` package provides an in-browser JSX/TSX compiler for playgrounds and documentation tools.
+The `@purrpose/client-babel` package provides in-browser JSX/TSX compiler and runtime for playgrounds and documentation tools.
 
 ## Recommended Reading
 

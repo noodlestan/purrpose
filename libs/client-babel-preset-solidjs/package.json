@@ -1,7 +1,7 @@
 {
   "name": "@purrpose/client-babel-preset-solidjs",
   "version": "0.0.12",
-  "description": "SolidJS JSX transform preset for `@purrpose/client-babel`.",
+  "description": "SolidJS JSX transform preset for `@purrpose/client-babel`, providing the `solidPreset` Babel preset for `babel-plugin-jsx-dom-expressions` configured with `moduleName` `solid-js/web`, SolidJS built-ins, `contextToCustomElements`, `wrapConditionals`, `generate: 'dom'`, and a `solid-js/web` scope `require`.",
   "keywords": [
     "library",
     "jsx",

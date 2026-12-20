@@ -1,7 +1,7 @@
 {
   "name": "@purrpose/client-babel",
   "version": "0.0.11",
-  "description": "In-browser JSX/TSX compiler for playgrounds and documentation tools.",
+  "description": "In-browser JSX/TSX compiler and runtime for playgrounds and documentation tools.",
   "keywords": [
     "library",
     "jsx",

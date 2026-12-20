@@ -1,6 +1,6 @@
 # Solid Shiki Service
 
-The `@purrpose/solid-shiki-service` package provides a Shiki syntax highlighting service for SolidJS.
+The `@purrpose/solid-shiki-service` package provides reactive, Prettier-formatted Shiki-highlighted HTML resources for SolidJS components.
 
 ## Recommended Reading
 

@@ -2,9 +2,9 @@
 
 ## Package: Client Babel
 
-**Purpose:** Provide runtime compilation and execution of JSX/TSX in the browser for interactive component previews.
+**Purpose:** Compile and run JSX/TSX in the browser.
 
-**Description:** In-browser JSX/TSX compiler for playgrounds and documentation tools.
+**Description:** In-browser JSX/TSX compiler and runtime for playgrounds and documentation tools.
 
 **Owner:** Project: Purrpose
 
