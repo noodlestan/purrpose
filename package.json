@@ -12,6 +12,16 @@
     "url": "https://github.com/noodlestan/purrpose.git"
   },
   "private": true,
+  "artDependencies": [
+    {
+      "type": "planning",
+      "repository": "noodlestan/purrfect",
+      "url": "https://github.com/noodlestan/purrfect.git",
+      "roles": [
+        "primary"
+      ]
+    }
+  ],
   "engines": {
     "node": "^24.0.0",
     "npm": "^11.12.1"
