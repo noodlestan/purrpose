@@ -84,3 +84,14 @@ Run from the repository root (monorepo):
 ```bash
 npm ci # to install dependencies.
 ```
+
+### Operating Instructions: Verifying Completion
+
+**Instructions:**
+
+Runs automatically on pre-commit hook (from the repository root):
+
+```bash
+npm run ci # lint, test and build
+npm run peer:check # enforces Noodlestan commons conventions
+```
